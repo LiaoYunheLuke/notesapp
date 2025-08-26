@@ -1,10 +1,10 @@
 import React from 'react';
-import TableComponent from './TableComponent';
+import InvoiceTableComponent from './InvoiceTableComponent';
 
 function App() {
   return (
     <div>
-      <TableComponent />
+      <InvoiceTableComponent />
     </div>
   );
 }
